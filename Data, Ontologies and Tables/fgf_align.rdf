@@ -1,0 +1,70 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rdf:RDF xmlns='http://knowledgeweb.semanticweb.org/heterogeneity/alignment'
+	 xmlns:rdf='http://www.w3.org/1999/02/22-rdf-syntax-ns#' 
+	 xmlns:xsd='http://www.w3.org/2001/XMLSchema#' 
+	 alignmentSource='AgreementMakerLight'>
+
+<Alignment>
+	<xml>yes</xml>
+	<level>0</level>
+	<type>11</type>
+	<onto1>http://example.org/src</onto1>
+	<onto2>http://example.org/tgt</onto2>
+	<uri1>http://example.org/src</uri1>
+	<uri2>http://example.org/tgt</uri2>
+	<map>
+		<Cell>
+			<entity1 rdf:resource="http://example.org/src#Measurement"/>
+			<entity2 rdf:resource="http://example.org/tgt#Measurement"/>
+			<measure rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.9801</measure>
+			<relation>=</relation>
+		</Cell>
+	</map>
+
+	<map>
+		<Cell>
+			<entity1 rdf:resource="http://example.org/src#value"/>
+			<entity2 rdf:resource="http://example.org/tgt#measurement_source_value"/>
+			<measure rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.8716</measure>
+			<relation>=</relation>
+		</Cell>
+	</map>
+
+	<map>
+		<Cell>
+			<entity1 rdf:resource="http://example.org/src#operator"/>
+			<entity2 rdf:resource="http://example.org/tgt#operator_concept_id"/>
+			<measure rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.776</measure>
+			<relation>=</relation>
+		</Cell>
+	</map>
+
+	<map>
+		<Cell>
+			<entity1 rdf:resource="http://example.org/src#unit"/>
+			<entity2 rdf:resource="http://example.org/tgt#unit_concept_id"/>
+			<measure rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.7112</measure>
+			<relation>=</relation>
+		</Cell>
+	</map>
+
+	<map>
+		<Cell>
+			<entity1 rdf:resource="http://example.org/src#samplingtime"/>
+			<entity2 rdf:resource="http://example.org/tgt#measurement_time"/>
+			<measure rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.648</measure>
+			<relation>=</relation>
+		</Cell>
+	</map>
+
+	<map>
+		<Cell>
+			<entity1 rdf:resource="http://example.org/src#samplingdate"/>
+			<entity2 rdf:resource="http://example.org/tgt#measurement_date"/>
+			<measure rdf:datatype="http://www.w3.org/2001/XMLSchema#float">0.648</measure>
+			<relation>=</relation>
+		</Cell>
+	</map>
+
+</Alignment>
+</rdf:RDF>
